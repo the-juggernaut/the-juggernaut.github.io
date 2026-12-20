@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Portfolio: serve locally",
+    "command": "npm",
+    "args": [
+      "run",
+      "serve"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "allow_concurrent_runs": false
+  },
+  {
+    "label": "Portfolio: watch TypeScript",
+    "command": "npm",
+    "args": [
+      "run",
+      "watch"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "allow_concurrent_runs": false
+  }
+]

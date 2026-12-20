@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work · Abhay Jagannath</title>
+  <meta name="description" content="Abhay Jagannath’s work on AI agents, collaborative software, edge inference and reinforcement learning.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./work.css">
+  <script src="../compiled/clock.js" type="module"></script>
+  <script src="../compiled/work/work.js" type="module"></script>
+</head>
+<body>
+<main>
+  <header>
+      <time id="local-time" aria-label="Time in Bengaluru"></time>
+      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Light mode" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path class="moon" d="M21 14A9.2 9.2 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/>
+        </svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+        </svg>
+      </button>
+    </header>
+  <h1>Work</h1>
+  <section>
+    <h2><a class="company" href="https://metaforms.ai/" target="_blank" rel="noopener"><img src="../assets/metaforms.svg" width="32" height="32" alt="">Metaforms</a> <span>Product Engineer</span><small>Aug 2025 – present</small></h2>
+    <p class="scope">I work with research teams to prioritize features, build and launch them, then track adoption.</p>
+    <div class="meta">
+      <ul>
+        <li>Took <strong>Change Management</strong> from the first spec to launch, cutting revision time by an estimated <strong>60%</strong>. AI agents compare drafts and propose edits that users can review and apply directly to a survey.</li>
+        <li>Built the first <strong>Dimensions</strong> agent and shipped it in our editor, helping land the first pilots. It turns questionnaires into working surveys. I built and maintained evaluations to check branching logic and response quotas.</li>
+        <li>Designed and built <strong>project versioning</strong> from scratch. Teams used it to manage revisions across <strong>182 projects</strong> without leaving Metaforms.</li>
+        <li>Extended our <strong>durable state</strong> layer with Yjs CRDTs. When people and agents edit the same survey at once, their changes merge automatically across connected editors.</li>
+        <li>Implemented <strong>context compaction</strong> so agents could resume long tasks without losing pending edits. I built offline evaluations from saved sessions to distinguish missed changes from failed edits.</li>
+        <li>I’m building <strong>Meta Agent</strong>, which passes work between specialized agents so decisions made during survey design carry through to programming.</li>
+      </ul>
+      <div>
+        <figure hidden>
+          <strong id="total"></strong>
+          <div class="history" tabindex="0" aria-label="Daily GitHub contributions. Use the arrow keys to explore dates.">
+            <div id="months"></div>
+            <div id="days"></div>
+          </div>
+          <div class="legend"><output id="date"></output><span>less <i></i><i></i><i></i><i></i><i></i> more</span></div>
+          <figcaption><a href="https://github.com/abhay-metaforms" target="_blank" rel="noopener">@abhay-metaforms</a> · Snapshot taken 20 Dec 2026</figcaption>
+        </figure>
+        <section class="previews">
+          <h3>Work previews</h3>
+          <button data-preview="changes" disabled>Change Management<small>Coming soon</small></button>
+          <button data-preview="dimensions" disabled>Dimensions<small>Coming soon</small></button>
+          <button data-preview="agent" disabled>Meta Agent<small>Coming soon</small></button>
+        </section>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2><a class="company" href="https://deepedge.ai/" target="_blank" rel="noopener"><img src="../assets/deepedge.svg" width="32" height="32" alt="">DeepEdge AI</a> <span>Machine Learning Engineer</span><small>Nov 2023 – Aug 2025</small></h2>
+    <ul>
+      <li>Led development of a <strong>visual inspection</strong> prototype for factory floors. I built the C++ SDK that ran models on edge devices and the backend that streamed predictions to a live dashboard over MQTT with TLS.</li>
+      <li>Adapted <strong>vision and speech models</strong> for devices with limited compute. I converted and quantized CNNs and Transformers for object tracking, image segmentation and speech recognition.</li>
+      <li>Removed repeated model and input setup from an <strong>AI annotation tool</strong>, cutting load time by <strong>30%</strong>.</li>
+    </ul>
+  </section>
+  <section>
+    <h2><a class="company" href="https://www.ti.com/" target="_blank" rel="noopener"><img src="../assets/ti.svg" width="32" height="32" alt="">Texas Instruments</a> <span>Digital Design Intern</span><small>Aug – Dec 2022</small></h2>
+    <ul>
+      <li>Built a Python and UVM toolkit to verify connections between components in low-power chips before fabrication.</li>
+    </ul>
+  </section>
+  <section class="education">
+    <h2>Education</h2>
+    <h3>BITS Pilani, Hyderabad Campus <small>Aug 2019 – Aug 2023</small></h3>
+    <p>B.E. in Electronics and Instrumentation Engineering</p>
+    <p class="project"><strong>Autonomous overtaking · 2021</strong><br>I trained a DDPG agent to pass cars in a driving simulator. Switching to NAdam and tuning the training setup cut the number of episodes needed for convergence from 2,000 to 700.</p>
+  </section>
+  <section class="stack">
+    <h2>Tech stack</h2>
+    <dl>
+      <div><dt>Languages</dt><dd>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#python"/></svg>Python</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#typescript"/></svg>TypeScript</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#javascript"/></svg>JavaScript</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#go"/></svg>Go</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#rust"/></svg>Rust</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#cplusplus"/></svg>C++</span>
+          <span>SQL</span>
+        </dd></div>
+      <div><dt>Web &amp; desktop</dt><dd>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#react"/></svg>React</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#tanstack"/></svg>TanStack</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#redux"/></svg>Redux</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#fastapi"/></svg>FastAPI</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#tauri"/></svg>Tauri</span>
+          <span>WebSockets</span>
+          <span>Yjs</span>
+        </dd></div>
+      <div><dt>Data &amp; infrastructure</dt><dd>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#postgresql"/></svg>PostgreSQL</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#mongodb"/></svg>MongoDB</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#redis"/></svg>Redis</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#supabase"/></svg>Supabase</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#docker"/></svg>Docker</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#amazonwebservices"/></svg>AWS</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#amazonredshift"/></svg>Amazon Redshift</span>
+        </dd></div>
+      <div><dt>AI &amp; agents</dt><dd>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#claude"/></svg>Claude</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#openai"/></svg>Codex</span>
+          <span>multi-agent orchestration</span>
+          <span>context engineering</span>
+          <span>tool calling</span>
+          <span>offline evals</span>
+          <span>LLM‑as‑a‑judge</span>
+        </dd></div>
+      <div><dt>Machine learning</dt><dd>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#pytorch"/></svg>PyTorch</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#tensorflow"/></svg>TensorFlow</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#onnx"/></svg>ONNX</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#opencv"/></svg>OpenCV</span>
+        </dd></div>
+      <div><dt>Edge &amp; hardware</dt><dd>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#gstreamer"/></svg>GStreamer</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#mqtt"/></svg>MQTT</span>
+          <span>Verilog</span>
+          <span>UVM</span>
+        </dd></div>
+      <div><dt>Observability &amp; product analytics</dt><dd>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#logfire"/></svg>Logfire</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#datadog"/></svg>Datadog</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#grafana"/></svg>Grafana</span>
+          <span><svg aria-hidden="true"><use href="../assets/stack.svg#posthog"/></svg>PostHog</span>
+        </dd></div>
+    </dl>
+  </section>
+  <footer><a href="../">home</a><a href="../interests/">interests →</a></footer>
+</main>
+<dialog id="preview" aria-labelledby="preview-title">
+  <form method="dialog"><button>Close ×</button></form>
+  <h2 id="preview-title"></h2>
+  <div id="preview-body"></div>
+  <small>Interactive example with fictional survey data.</small>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "abhay-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "watch": "tsc --watch",
+    "serve": "npm run build && python3 -m http.server 8000 --bind 127.0.0.1",
+    "test": "npm run build && node --test"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
