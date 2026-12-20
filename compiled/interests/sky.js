@@ -13,13 +13,13 @@ export function skyPosition(width, height, heading) {
     }
     return { x: width * 0.84, y: height * 0.24, r: Math.min(28, width * 0.023) };
 }
-export function drawOrb(ctx, orb, day, accent) {
+export function drawOrb(ctx, orb, day, color) {
     ctx.save();
     ctx.translate(orb.x, orb.y);
     ctx.scale(orb.r, orb.r);
     ctx.beginPath();
     if (day) {
-        ctx.strokeStyle = accent;
+        ctx.strokeStyle = color;
         ctx.lineWidth = 0.075;
         ctx.arc(0, 0, 1, 0, Math.PI * 2);
         ctx.stroke();
@@ -33,7 +33,7 @@ export function drawOrb(ctx, orb, day, accent) {
         ctx.stroke();
     }
     else {
-        ctx.fillStyle = accent;
+        ctx.fillStyle = color;
         ctx.rotate(-0.55);
         ctx.arc(0, 0, 1, Math.PI / 2, Math.PI * 1.5);
         ctx.bezierCurveTo(-0.55, -0.55, -0.55, 0.55, 0, 1);

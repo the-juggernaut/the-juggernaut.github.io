@@ -18,13 +18,13 @@ export function skyPosition(width: number, height: number, heading: DOMRect) {
 
 export type Orb = ReturnType<typeof skyPosition>;
 
-export function drawOrb(ctx: CanvasRenderingContext2D, orb: Orb, day: boolean, accent: string) {
+export function drawOrb(ctx: CanvasRenderingContext2D, orb: Orb, day: boolean, color: string) {
   ctx.save();
   ctx.translate(orb.x, orb.y);
   ctx.scale(orb.r, orb.r);
   ctx.beginPath();
   if (day) {
-    ctx.strokeStyle = accent;
+    ctx.strokeStyle = color;
     ctx.lineWidth = 0.075;
     ctx.arc(0, 0, 1, 0, Math.PI * 2);
     ctx.stroke();
@@ -37,7 +37,7 @@ export function drawOrb(ctx: CanvasRenderingContext2D, orb: Orb, day: boolean, a
     }
     ctx.stroke();
   } else {
-    ctx.fillStyle = accent;
+    ctx.fillStyle = color;
     ctx.rotate(-0.55);
     ctx.arc(0, 0, 1, Math.PI / 2, Math.PI * 1.5);
     ctx.bezierCurveTo(-0.55, -0.55, -0.55, 0.55, 0, 1);

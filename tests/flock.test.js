@@ -40,3 +40,25 @@ test('the grouping slider controls attraction independently of speed', () => {
     assert.equal(left.vy, 55);
   }
 });
+
+test('resizing preserves relative positions', () => {
+  const flock = new Flock();
+  flock.resize(100, 200);
+  flock.edit(20, 100, 18, false);
+  flock.resize(500, 400);
+  assert.equal(flock.birds[0].x, 100);
+  assert.equal(flock.birds[0].y, 200);
+});
+
+test('a bird added at the orb center recovers without invalid coordinates', () => {
+  const flock = new Flock();
+  flock.resize(800, 600);
+  flock.edit(orb.x, orb.y, 18, false);
+  const bird = flock.birds[0];
+  bird.keepClear(orb);
+  assert(Math.hypot(bird.x - orb.x, bird.y - orb.y) > orb.r);
+  for (let i = 0; i < 600; i++) {
+    flock.step(1 / 60, 100, orb);
+    assert(bird.x >= 0 && bird.x < 800 && bird.y >= 0 && bird.y < 600);
+  }
+});

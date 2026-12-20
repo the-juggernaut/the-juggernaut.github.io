@@ -3,6 +3,7 @@ export class FlockRenderer {
     ink;
     birdColor = '';
     accent = '';
+    moon = '';
     width = 0;
     height = 0;
     protectedAreas = [];
@@ -16,7 +17,8 @@ export class FlockRenderer {
     updateColors() {
         const style = getComputedStyle(document.documentElement);
         this.birdColor = style.getPropertyValue('--ink').trim();
-        this.accent = style.getPropertyValue('--this.accent').trim();
+        this.accent = style.getPropertyValue('--accent').trim() || this.birdColor;
+        this.moon = style.getPropertyValue('--moon').trim() || this.accent;
     }
     resize(w, h) {
         this.width = w;
@@ -34,7 +36,7 @@ export class FlockRenderer {
     draw(birds, orb, day) {
         const { ink, width, height, accent, birdColor, protectedAreas } = this;
         ink.clearRect(0, 0, width, height);
-        drawOrb(ink, orb, day, accent);
+        drawOrb(ink, orb, day, day ? accent : this.moon);
         for (const bird of birds) {
             const { x, y } = bird;
             const flap = Math.sin(bird.phase);

@@ -1,51 +1,118 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>interests · Abhay Jagannath</title>
-  <meta name="description" content="abhay jagannath, a product engineer in Bengaluru.">
-  <link rel="stylesheet" href="../style.css">
-  <script src="../compiled/clock.js" type="module"></script>
-  <script src="../compiled/interests/flock.js" type="module"></script>
-</head>
-<body class="interests">
-  <canvas id="sky" aria-hidden="true"></canvas>
-  <main>
-    <header>
-      <time id="local-time" aria-label="Time in Bengaluru"></time>
-      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Light mode" hidden>
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-          <path class="moon" d="M21 14A9.2 9.2 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/>
-        </svg>
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
-          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
-        </svg>
-      </button>
-    </header>
-    <h1>interests</h1>
-    <p>beyond work, i’m listening to music or at a gig in town, larping as a <a href="https://letterboxd.com/the_juggernaut/" target="_blank" rel="noopener">cinephile</a> or (occasionally) <a href="https://www.goodreads.com/user/show/146302106-abhay" target="_blank" rel="noopener">reading</a>.</p>
-    <p>i made a <a href="https://github.com/the-juggernaut/NTS_Episode_Spotify_Playlist" target="_blank" rel="noopener">little script</a> to turn <a href="https://nts.live" target="_blank" rel="noopener">NTS</a> radio sets into spotify playlists.</p>
-    <nav class="profiles" aria-label="Music, film and books">
-      <a href="https://www.last.fm/user/the_juggernut" target="_blank" rel="me noopener" aria-label="Last.fm"><svg aria-hidden="true"><use href="../assets/links.svg#lastdotfm"/></svg><span>Last.fm</span></a>
-      <a href="https://open.spotify.com/user/1szl78sr8wjd56g2kz5olfwt6" target="_blank" rel="me noopener" aria-label="Spotify"><svg aria-hidden="true"><use href="../assets/links.svg#spotify"/></svg><span>Spotify</span></a>
-      <a href="https://music.apple.com/profile/_juggernaut" target="_blank" rel="me noopener" aria-label="Apple Music"><svg aria-hidden="true"><use href="../assets/links.svg#applemusic"/></svg><span>Apple Music</span></a>
-      <a href="https://rateyourmusic.com/~the_juggernaut" target="_blank" rel="me noopener" aria-label="Rate Your Music"><svg aria-hidden="true"><use href="../assets/links.svg#rym"/></svg><span>Rate Your Music</span></a>
-      <a href="https://letterboxd.com/the_juggernaut/" target="_blank" rel="me noopener" aria-label="Letterboxd"><svg aria-hidden="true"><use href="../assets/links.svg#letterboxd"/></svg><span>Letterboxd</span></a>
-      <a href="https://www.goodreads.com/user/show/146302106-abhay" target="_blank" rel="me noopener" aria-label="Goodreads"><svg aria-hidden="true"><use href="../assets/links.svg#goodreads"/></svg><span>Goodreads</span></a>
-    </nav>
-    <footer><a href="../">home</a><a href="../work/">work →</a></footer>
-  </main>
-  <button id="orb-link" type="button" popovertarget="repo-preview" aria-label="Preview the original flock simulator on GitHub" title="About the flock" hidden></button>
-  <aside id="repo-preview" popover>
-    <a href="https://github.com/the-juggernaut/Flocking_Boids" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="../assets/links.svg#github"/></svg>Flocking_Boids ↗</a>
-    <p>my original flock simulator in Processing.</p>
-  </aside>
-  <div id="flock" hidden>
-    <button id="reset">reset</button>
-    <label for="speed">speed <input id="speed" type="range" min="0.5" max="2" step="0.1" value="1.4"></label>
-    <label for="grouping">grouping <input id="grouping" type="range" min="0" max="100" step="5" value="50"></label>
-    <button id="motion">pause</button>
-  </div>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>interests · Abhay Jagannath</title>
+    <meta name="description" content="abhay jagannath, a product engineer in Bengaluru." />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="./interests.css" />
+    <script src="../compiled/clock.js" type="module"></script>
+    <script src="../compiled/interests/flock.js" type="module"></script>
+  </head>
+  <body class="interests">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <main>
+      <header>
+        <time id="local-time" aria-label="Time in Bengaluru"></time>
+      </header>
+      <h1>interests</h1>
+      <p>
+        beyond work, i’m listening to music or at a gig in town, larping as a
+        <a href="https://letterboxd.com/the_juggernaut/" target="_blank" rel="noopener"
+          >cinephile</a
+        >
+        or (occasionally)
+        <a href="https://www.goodreads.com/user/show/146302106-abhay" target="_blank" rel="noopener"
+          >reading</a
+        >.
+      </p>
+      <p>
+        i made a
+        <a
+          href="https://github.com/the-juggernaut/NTS_Episode_Spotify_Playlist"
+          target="_blank"
+          rel="noopener"
+          >little script</a
+        >
+        to turn <a href="https://nts.live" target="_blank" rel="noopener">NTS</a> radio sets into
+        spotify playlists.
+      </p>
+      <nav class="profiles" aria-label="Music, film and books">
+        <a
+          href="https://www.last.fm/user/the_juggernut"
+          target="_blank"
+          rel="me noopener"
+          aria-label="Last.fm"
+          ><svg aria-hidden="true"><use href="../assets/links.svg#lastdotfm" /></svg
+          ><span>Last.fm</span></a
+        >
+        <a
+          href="https://open.spotify.com/user/1szl78sr8wjd56g2kz5olfwt6"
+          target="_blank"
+          rel="me noopener"
+          aria-label="Spotify"
+          ><svg aria-hidden="true"><use href="../assets/links.svg#spotify" /></svg
+          ><span>Spotify</span></a
+        >
+        <a
+          href="https://music.apple.com/profile/_juggernaut"
+          target="_blank"
+          rel="me noopener"
+          aria-label="Apple Music"
+          ><svg aria-hidden="true"><use href="../assets/links.svg#applemusic" /></svg
+          ><span>Apple Music</span></a
+        >
+        <a
+          href="https://rateyourmusic.com/~the_juggernaut"
+          target="_blank"
+          rel="me noopener"
+          aria-label="Rate Your Music"
+          ><svg aria-hidden="true"><use href="../assets/links.svg#rym" /></svg
+          ><span>Rate Your Music</span></a
+        >
+        <a
+          href="https://letterboxd.com/the_juggernaut/"
+          target="_blank"
+          rel="me noopener"
+          aria-label="Letterboxd"
+          ><svg aria-hidden="true"><use href="../assets/links.svg#letterboxd" /></svg
+          ><span>Letterboxd</span></a
+        >
+        <a
+          href="https://www.goodreads.com/user/show/146302106-abhay"
+          target="_blank"
+          rel="me noopener"
+          aria-label="Goodreads"
+          ><svg aria-hidden="true"><use href="../assets/links.svg#goodreads" /></svg
+          ><span>Goodreads</span></a
+        >
+      </nav>
+      <footer><a href="../">home</a><a href="../work/">work →</a></footer>
+    </main>
+    <button
+      id="orb-link"
+      type="button"
+      popovertarget="repo-preview"
+      aria-label="Preview the original flock simulator on GitHub"
+      title="About the flock"
+      hidden
+    ></button>
+    <aside id="repo-preview" popover>
+      <a href="https://github.com/the-juggernaut/Flocking_Boids" target="_blank" rel="noopener"
+        ><svg aria-hidden="true"><use href="../assets/links.svg#github" /></svg>Flocking_Boids ↗</a
+      >
+      <p>my original flock simulator in Processing.</p>
+    </aside>
+    <div id="flock" hidden>
+      <button id="reset">reset</button>
+      <label for="speed"
+        >speed <input id="speed" type="range" min="0.5" max="2" step="0.1" value="1.4"
+      /></label>
+      <label for="grouping"
+        >grouping <input id="grouping" type="range" min="0" max="100" step="5" value="50"
+      /></label>
+      <button id="motion">pause</button>
+    </div>
+  </body>
 </html>
